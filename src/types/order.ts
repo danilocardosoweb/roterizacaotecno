@@ -1,0 +1,56 @@
+export interface Order {
+  Status: string;
+  Pedido: number;
+  Cliente: string;
+  "Nr Pedido": number;
+  "Base de Origem": string;
+  "Data Implant": Date | string;
+  "Sem/Ent": string;
+  "Data Entrega": Date | string;
+  "Data Ent.Orig": Date | string;
+  "Data Prog": Date | string;
+  "Data Ult Fat": Date | string;
+  Produto: string;
+  Ferramenta: string;
+  "Un.At": string;
+  "Un.Fat": number;
+  "Pedido Kg": number;
+  "Pedido Pc": number;
+  "Saldo Kg": number;
+  "Saldo Pc": number;
+  "Empenho Kg": number;
+  "Empenho Pc": number;
+  "Produzido Kg": number;
+  "Produzido Pc": number;
+  "Embalado Kg": number;
+  "Embalado Pc": number;
+  "Romaneio Kg": number;
+  "Romaneio Pc": number;
+  "Faturado Kg": number;
+  "Faturado Pc": number;
+  Prior: string;
+  "Valor Pedido": number;
+  "Aliq. IPI": number;
+  "Aliq. ICMS": number;
+  Representante: string;
+  CFOP: number;
+  Natureza: string;
+  Liga: string;
+  Têmpera: string;
+  "Código Mercado": string;
+  "Item do Cliente": string;
+  "Local Entrega": string;
+  "Cidade Entrega": string;
+  "Atend.Pedido": string;
+  "Sit Item OF": string;
+  "Notas Fiscais": string;
+  Crédido: string;
+  "Condições Especiais": string;
+  "Obs. Situação": string;
+  "Cod.Rota": string;
+  Rota: string;
+  
+  // Campos de geocodificação (adicionados posteriormente)
+  lat?: number;
+  lon?: number;
+}
